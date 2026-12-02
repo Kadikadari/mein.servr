@@ -1,1 +1,4 @@
-https://def33.ycnapi.com
+
+https://def33.ycnapi.com/api/categories
+https://def33.ycnapi.com/api/categories/id/channels
+http://def33.ycnapi.com/api/channel/
