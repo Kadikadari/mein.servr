@@ -1,4 +1,4 @@
 
 https://def90.ycnapi.com/api/categories
-https://def90.ycnapi.com/api/categories/id/channels
-http://def90.ycnapi.com/api/channel/
+https://deft.ycnapi.com/api/categories/id/channels
+http://deft.ycnapi.com/api/channel/
